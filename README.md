@@ -39,7 +39,7 @@ Inside any prompt, the same six symbols do all the work:
 |---|---|---|
 | `KEY = value` | a setting | `PRIORITY = MANDATORY` |
 | `[a, b, c]` | a list | `REASON = [repetitive, cliché, robotic]` |
-| `{a | b}` or `[a|b]` | a map, or "or" between items | `POSITION = [reasoning|planning|think|cot]` |
+| `{a \| b}` or `[a\|b]` | a map, or "or" between items | `POSITION = [reasoning|planning|think|cot]` |
 | `->` | "turns into" / what to do instead | `"he knocked twice" -> "the frame rattled"` |
 | `=>` | a resolution: allowed or not | `... => ALLOWED` |
 | `SCREAMING_SNAKE` | the prompt's own vocabulary | `describe_in_other_words` |
